@@ -1,0 +1,13 @@
+table_name,flag,table_count,process_start_time,process_end_time,process_duration_sec,query_start_time,query_end_time,query_duration_sec,file_write_start_time,file_write_end_time,file_write_duration_sec,File_count,session,status
+general_acct_mast_table,Y,0,11:08:20.493,11:08:20.526,0.032617,,,0.000000,,,0.000000,0,Session-1,Failed: ORA-00942: table or view does not exist
+GL_SUB_HEAD_TABLE,Y,0,11:08:20.528,11:08:20.557,0.028968,,,0.000000,,,0.000000,0,Session-1,Failed: ORA-00942: table or view does not exist
+LA_ACCT_MAST_TABLE,Y,0,11:08:20.560,11:08:20.580,0.019686,,,0.000000,,,0.000000,0,Session-1,Failed: ORA-00942: table or view does not exist
+general_acct_mast_table,Y,0,11:14:37.624,11:14:37.680,0.056238,,,0.000000,,,0.000000,0,Session-1,Failed: ORA-00942: table or view does not exist
+GL_SUB_HEAD_TABLE,Y,0,11:14:37.682,11:14:37.762,0.080617,,,0.000000,,,0.000000,0,Session-1,Failed: ORA-00942: table or view does not exist
+LA_ACCT_MAST_TABLE,Y,0,11:14:37.764,11:14:37.815,0.050830,,,0.000000,,,0.000000,0,Session-1,Failed: ORA-00942: table or view does not exist
+BII_FINACLE.general_acct_mast_table,Y,417,11:20:31.812,11:20:32.152,0.340110,11:20:31.883,11:20:32.142,0.258611,11:20:32.073,11:20:32.142,0.068780,417,Session-1,Success
+BII_FINACLE.GL_SUB_HEAD_TABLE,Y,0,11:20:32.153,11:20:32.306,0.153644,11:20:32.188,11:20:32.304,0.116282,11:20:32.302,11:20:32.304,0.002308,0,Session-1,Success (Empty Table)
+BII_FINACLE.LA_ACCT_MAST_TABLE,Y,0,11:20:32.308,11:20:32.576,0.267906,11:20:32.396,11:20:32.566,0.169881,11:20:32.565,11:20:32.566,0.000898,0,Session-1,Success (Empty Table)
+BII_FINACLE.general_acct_mast_table,Y,417,14:14:52.410,14:14:52.751,0.340798,14:14:52.464,14:14:52.736,0.271348,14:14:52.563,14:14:52.736,0.172807,417,Session-1,Success
+BII_FINACLE.GL_SUB_HEAD_TABLE,Y,0,14:14:52.752,14:14:52.824,0.071806,14:14:52.794,14:14:52.822,0.028145,14:14:52.821,14:14:52.822,0.000717,0,Session-1,Success (Empty Table)
+BII_FINACLE.LA_ACCT_MAST_TABLE,Y,0,14:14:52.825,14:14:52.992,0.167732,14:14:52.844,14:14:52.976,0.132049,14:14:52.975,14:14:52.976,0.000862,0,Session-1,Success (Empty Table)
