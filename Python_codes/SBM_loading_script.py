@@ -22,10 +22,10 @@ except Exception as e:
 # Load Master CSVs
 # =========================
 def load_masters():
-    input_master = pd.read_csv("input_master.csv")
-    output_master = pd.read_csv("output_master.csv")
-    connection_master = pd.read_csv("connection_master.csv")
-    run_param = pd.read_csv("run_parameter.csv")
+    input_master = pd.read_csv(r'C:\Users\Admin\OneDrive - TREOHM ANALYTICS PRIVATE LIMITED\Documents\Pyspark_codes\input_master.csv')
+    output_master = pd.read_csv(r'C:\Users\Admin\OneDrive - TREOHM ANALYTICS PRIVATE LIMITED\Documents\Pyspark_codes\output_master.csv')
+    connection_master = pd.read_csv(r'C:\Users\Admin\OneDrive - TREOHM ANALYTICS PRIVATE LIMITED\Documents\Pyspark_codes\connection_master.csv')
+    run_param = pd.read_csv(r'C:\Users\Admin\OneDrive - TREOHM ANALYTICS PRIVATE LIMITED\Documents\Pyspark_codes\run_parameter.csv')
     return input_master, output_master, connection_master, run_param
 
 
